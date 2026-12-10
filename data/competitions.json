@@ -792,6 +792,66 @@
       "format": "报名截止 2026-11-29 18:00（elp.1xi.co/EtwRo0F，须交承诺书、路演 PPT、信用中国报告）→ 12 月初材料评审初赛 → 12 月上旬现场演示 8 分钟 + 答辩 5 分钟决赛 → 尽职调查 → 闭幕式颁奖。不收费用；**报名窗口已过，按实际截止日归档**",
       "url": "https://www.thnet.gov.cn/thdt/tzgg/qtgg/content/post_11107924.html",
       "last_verified": "2026-11-30"
+    },
+    {
+      "slug": "shanghai-super-opc-2027",
+      "name": "OPC 超级个体创新创业大赛（上海）",
+      "region": "cn",
+      "organizer": "上海市经济和信息化委员会、上海市徐汇区人民政府、上海临港经济发展（集团）有限公司、上海国有资本投资有限公司主办；上海市中小企业发展服务中心承办",
+      "eligibility": "面向全国。独立开发者、内容创作者、高校师生与科研团队、初创企业与创新团队；团队核心成员原则上不超过 5 人，企业全职人员不超过 10 人；AI 须在核心产品/创作/交付中发挥实质作用，已有可展示、运行或核验的成果",
+      "stage": "一人公司/超级个体、独立开发者、早期创新团队与企业均可",
+      "deadline": "2027-01-10",
+      "event_date": "2027 年（总决赛，日期待公布）",
+      "prize": "三赛道独立评奖共 18 个奖项：一等奖每赛道 1 名 5 万元、二等奖每赛道 2 名 2 万元、三等奖每赛道 3 名 1 万元；另享算力/大模型调用额度、直通 WAIC 展示、OPC 社区工位与 Token 普惠、投融资对接、市场拓展等 8 项权益",
+      "tracks": ["AI 软件创新与应用服务（智能体/开发工具/工作流自动化）", "AIGC 内容创作（影像/动画/互动内容）", "AI 智能硬件及设计（智能设备/机器人/产品设计）"],
+      "format": "全国报名即日起至 2027-01-10 24:00（sopc.xy-nova.com 在线提交）→ 2027 年 1 月上旬线上初赛（材料与专家书面评审）→ 1 月线下复赛（OPC 社区赛点成果展示与答辩）→ 60 强公示与尽调 → 总决赛暨 2027 超级个体（OPC）经济发展大会。官方报名站完整",
+      "url": "https://sopc.xy-nova.com",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "slug": "create-ai-agents-championship-2027",
+      "name": "Create AI Agents Championship 2027",
+      "region": "intl",
+      "organizer": "Dubai Chamber of Digital Economy (Dubai Chambers)",
+      "eligibility": "Open worldwide to individuals and teams (max 6 members), no minimum age; students, builders, entrepreneurs and non-technical participants welcome. The AI Agent must be at idea/prototype/early-MVP stage and original, not a commercialised product; finalists must present a fully working agent on stage in Dubai. Winners must set up or already hold a Dubai-licensed company to receive the grant",
+      "stage": "Idea / prototype / early MVP; bootstrapped to early-stage",
+      "deadline": "2027-01-31",
+      "event_date": "First week of May 2027 (Grand Final, Dubai)",
+      "prize": "USD 150,000 grant to each of four category winners (USD 750,000 total); one winner also named Dubai AI Agent of the Year with additional funding. Grants are non-cash, non-transferable and must fund development and Dubai business set-up",
+      "tracks": ["Best Societal AI Agent", "Best Personal AI Agent", "Best Business AI Agent", "Best Youth AI Agent (lead under 21)"],
+      "format": "Free to enter. Launched Oct 7, 2026; registration + agent/pitch-deck/demo-video submissions close January 2027 (official page states month only; Jan 31 used as conservative reference) → 24 semi-finalists + Tech Accelerator in Jan → semi-final pitch Mar 2027 → 12 finalists → Grand Final first week of May 2027. Submissions in English only",
+      "url": "https://www.dubaichamberdigital.com/create-ai-agents",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "slug": "humanx-catalyst-pitch-2027",
+      "name": "Catalyst Pitch Competition @ HumanX 2027 (Las Vegas)",
+      "region": "intl",
+      "organizer": "HumanX",
+      "eligibility": "Independent startups founded 2021 or later, under USD 10M total external funding, bootstrapped through Series A, fewer than 20 employees, with a live MVP/beta or commercially available product (concept-only not eligible). Startups must exhibit with a kiosk at HumanX to reach the semi-finals",
+      "stage": "Bootstrapped to Series A",
+      "deadline": "2027-01-15",
+      "event_date": "March 8-10, 2027 (Las Vegas, alongside HumanX US)",
+      "prize": "No cash prize; winners receive global travel and a full exhibitor experience at HumanX Amsterdam 2027. Semi-finalists gain exposure to tier-1 VCs and enterprise buyers; alumni startups have raised over USD 704M",
+      "tracks": ["Agentic AI & Autonomous Workflows", "Enterprise Security, Governance & Trust", "AI Infrastructure, Compute & Data Stack", "Industry-Specific Vertical AI", "Enterprise Productivity & GTM Engines", "Physical AI, Robotics & Spatial Intelligence"],
+      "format": "Applications Nov 4, 2026 - Jan 15, 2027 → semi-finalists informed Jan 20, must confirm kiosks by Jan 27 → announced Feb 1 → live pitch on HumanX Las Vegas main stage Mar 8-10, 2027. 36 semi-finalists across 6 tracks; requires a paid exhibitor kiosk package to advance",
+      "url": "https://www.humanx.co/us/pitch-competitions",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "slug": "zhumeng-jilin-ai-2027",
+      "name": "「逐梦吉林·智创未来」创业大赛",
+      "region": "cn",
+      "organizer": "吉林省人力资源和社会保障厅会同省教育厅、省科技厅、省工信厅、省农业农村厅、省退役军人事务厅、团省委、省妇联联合主办；吉林省人才交流开发中心承办",
+      "eligibility": "不限户籍地域，已在吉林创业或有意向到吉林创业的高校毕业生等青年创业者；团队成员均年满 16 周岁、不超过 3 人；经营主体不能为上市公司；项目须有创新性技术/产品/经营模式且无知识产权纠纷",
+      "stage": "青年创业者/早期创业团队",
+      "deadline": "2026-12-31",
+      "event_date": "2027-03-30 前（决赛）",
+      "prize": "4 个赛道各设一等奖 1 名、二等奖 2 名、三等奖 3 名、优秀奖 4 名（公告未列具体金额）；配套资源对接市集与投资机构签约；金额以组委会公布为准",
+      "tracks": ["人工智能（机器人）与汽车赛道（智能驾驶/机器人/机器视觉/大模型应用）", "光电信息与半导体赛道", "氢能与绿色储能赛道", "「吉遇未来」海归人才专项赛道"],
+      "format": "报名 2026-12-07 至 12-31（指定二维码在线提交）→ 2027-01-15 前初赛（书面评审，择优 30% 进复赛）→ 02-28 前复赛（现场路演，各赛道前 10 进决赛）→ 03-30 前决赛（现场路演及颁奖）。AI 是四个主体赛道之首",
+      "url": "https://hrss.jl.gov.cn/gg/202612/t20261207_9757888.html",
+      "last_verified": "2026-12-10"
     }
   ]
 }
