@@ -852,6 +852,51 @@
       "format": "报名 2026-12-07 至 12-31（指定二维码在线提交）→ 2027-01-15 前初赛（书面评审，择优 30% 进复赛）→ 02-28 前复赛（现场路演，各赛道前 10 进决赛）→ 03-30 前决赛（现场路演及颁奖）。AI 是四个主体赛道之首",
       "url": "https://hrss.jl.gov.cn/gg/202612/t20261207_9757888.html",
       "last_verified": "2026-12-10"
+    },
+    {
+      "slug": "chongqing-bishan-mengjie-aigc-2027",
+      "name": "2026 中国·重庆璧山「梦界创想+」AIGC 创新创作创业大赛",
+      "region": "cn",
+      "organizer": "重庆通用智能学会、重庆市科幻学会、重庆西算大数据有限公司主办；重庆市教委、市文旅委、团市委、市科协、市广电局、璧山区人民政府、重庆人工智能学院指导",
+      "eligibility": "高校师生、科研机构人员、科技工作者、个人开发者、OPC 团队、企业均可参赛，个人和团队均可；符合条件的海外华人华侨创作者可参加；未满 18 周岁须监护人签署同意书。主办/承办/支持单位人员及评审专家直系亲属回避",
+      "stage": "个人开发者、OPC 团队、高校师生及企业创作团队",
+      "deadline": "2027-01-18",
+      "event_date": "2027-04-29（颁奖典礼）",
+      "prize": "总奖金 20 万元（税前）：四赛道等级奖 18.4 万（每赛道一等 1 名 2 万、二等 2 名 7000 元、三等 4 名 3000 元），萧星寒专项奖 1.6 万；另设人气直通决赛名额、赛后 OPC 社区与 AIGC 产业园人才项目对接",
+      "tracks": ["缙云赛道（AIGC 影视短片与动画，AI 生成占比≥70%）", "星云赛道（VR/XR/MR 三维空间与虚拟展馆）", "梦竞赛道（互动游戏设计）", "具身赛道（康养服务任务，仿真训练+线下真机验证）"],
+      "format": "报名与作品征集 2026-12-03 至 2027-01-18 24:00（tongverse.com/Competition3 实名注册投稿）→ 01-19 至 02-01 资格审查与初评 → 02-16 至 02-22 入围公示 → 02-23 至 03-15 决赛命题创作 → 03-16 至 03-18 具身赛道真机验证 → 04-29 颁奖。官方明确将 OPC 团队列为参赛对象",
+      "url": "https://www.tongverse.com/Competition3",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "win-in-taicang-10-2027",
+      "name": "「吴健雄杯」第十届「创赢太仓」全球创新创业大赛",
+      "region": "cn",
+      "organizer": "中共太仓市委人才工作领导小组办公室、太仓市人力资源和社会保障局主办；江苏省人力资源和社会保障厅指导",
+      "eligibility": "面向社会公开征集，个人报名或引才机构推荐；项目领衔人才须全日制本科及以上学历学位，未获「科创太仓」「青创太仓」等市级赛事奖项，且 2026-01-01 以前未在苏州大市注册成立企业。人工智能为六大重点产业领域之一",
+      "stage": "高层次人才创业团队/未落地早期项目",
+      "deadline": "2027-01-06",
+      "event_date": "2027-07（总决赛，太仓）",
+      "prize": "晋级赛一等奖 20 万、二等奖 10 万、三等奖 5 万、优胜奖 2 万；总决赛特等奖 100 万、一等奖 50 万、二等奖 40 万、三等奖 30 万（奖金 10% 获奖即拨，90% 入选人才计划后拨付）；贯通太仓科技领军人才计划，另享最高 1000 万人才贷与免费人才公寓",
+      "tracks": ["人工智能", "集成电路（电子信息）", "高端装备", "先进材料", "生物医药及大健康", "航空航天"],
+      "format": "统一线上平台报名（zwfw.taicang.gov.cn/applications/tc-talent-integration/index.html#/cy03），当前最近一场为电子科技大学专场（聚焦集成电路/人工智能，2027-01-06 24:00 截止）；另有深圳站 2027-05（含 AI）→ 2027-07 总决赛。deadline 取当前可报专场的最近截止日",
+      "url": "https://zwfw.taicang.gov.cn/applications/tc-talent-integration/index.html",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "entrepreneurship-world-cup-2027",
+      "name": "Entrepreneurship World Cup 2027",
+      "region": "intl",
+      "organizer": "Global Entrepreneurship Network (GEN) & Monsha'at (Saudi Arabia SME Authority)",
+      "eligibility": "Global startups at Idea, Early or Growth stage, less than 10 years old at the Global Finals and under 250 full-time employees. Idea: validated concept, no revenue required; Early: functional product/prototype with early users, <USD 1M annual revenue, registered legal entity; Growth: >=USD 1M annual revenue, registered legal entity",
+      "stage": "Idea / Early / Growth",
+      "deadline": "2027-05-31",
+      "event_date": "November 2027 (Global Finals, Riyadh)",
+      "prize": "USD 1,000,000 total equity-free cash prizes across 12 winners: Early Stage grand prize USD 200,000 (2nd 150K, 3rd 90K, 4th 50K), Growth grand prize USD 160,000, Idea grand prize USD 30,000; four AI sub-tracks USD 50,000 each (AI Infrastructure & Platforms, Smart Manufacturing & Mobility, Energy/Water/Sustainable Systems, Gaming & Immersive Tech) awarded among finalists of any stage",
+      "tracks": ["Idea Stage", "Early Stage", "Growth Stage", "AI Sub-Tracks: AI Infrastructure & Platforms", "AI Sub-Tracks: Smart Manufacturing & Mobility", "AI Sub-Tracks: Energy, Water & Sustainable Systems", "AI Sub-Tracks: Gaming & Immersive Tech"],
+      "format": "Free to apply, closes May 31, 2027 23:59 Riyadh time (UTC+3) → selection announced Jul 2027 → top 250 virtual bootcamp Aug 2027 → EWC 100 announced Sep 2027 → live Global Finals in Riyadh Nov 2027. AI sub-tracks are open to finalists across all stages",
+      "url": "https://entrepreneurshipworldcup.com/",
+      "last_verified": "2026-12-30"
     }
   ]
 }
